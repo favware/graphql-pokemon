@@ -2094,7 +2094,7 @@ const entries: [string, PokemonTypes.DexEntry][] = [
 	[
 		'tatsugirimega',
 		{
-			abilities: { first: 'commander', hidden: 'stormdrain' },
+			abilities: { first: 'specialorder' },
 			baseStats: { hp: 68, atk: 65, def: 90, spa: 135, spd: 125, spe: 92 },
 			catchRate: {
 				base: 100,

@@ -31511,7 +31511,7 @@
 							"name": "Flash Fire",
 							"key": "flashfire",
 							"bulbapediaPage": "https://bulbapedia.bulbagarden.net/wiki/Flash_Fire_(Ability)",
-							"desc": "This Pokémon is immune to Fire-type moves. The first time it is hit by a Fire-type move, its offensive stat is multiplied by 1.5 while using a Fire-type attack as long as it remains active and has this Ability. If this Pokémon is frozen, it cannot be defrosted by Fire-type attacks.",
+							"desc": "This Pokémon is immune to Fire-type moves. The first time it is hit by a Fire-type move, its offensive stat is multiplied by 1.5 while using a Fire-type attack as long as it remains active and has this Ability. If this Pokémon is frozen, it cannot be defrosted by Fire-type attacks. This Pokémon is given the Fire Boost status when hit by a Fire-type move.",
 							"isFieldAbility": "In Pokémon Sword and Shield, If you have a Pokémon with Flash Fire at the front of your party (even if fainted), there is a 50% chance an encounter with a Fire-type Pokémon will be forced, if possible.",
 							"serebiiPage": "https://www.serebii.net/abilitydex/flash_fire.shtml",
 							"shortDesc": "This Pokémon's Fire attacks do 1.5× damage if hit by one Fire move; Fire immunity.",

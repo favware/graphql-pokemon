@@ -4844,6 +4844,9 @@ export const moves = new Collection<string, PokemonTypes.Move>([
 			accuracy: 90,
 			basePower: '60',
 			category: 'Special',
+			champions: { 
+				accuracy: 100,
+			},
 			contestType: 'Beautiful',
 			desc: 'This move is always a critical hit unless the target is under the effect of Lucky Chant or has the Battle Armor or Shell Armor Abilities.',
 			maxMovePower: 110,
@@ -8973,6 +8976,9 @@ export const moves = new Collection<string, PokemonTypes.Move>([
 			accuracy: 85,
 			basePower: '0',
 			category: 'Status',
+			champions: { 
+				accuracy: 100,
+			},
 			contestType: 'Clever',
 			desc: "Lowers the target's Special Defense by 2 stages.",
 			name: 'Metal Sound',
@@ -9889,7 +9895,10 @@ export const moves = new Collection<string, PokemonTypes.Move>([
 			priority: 0,
 			shortDesc: 'Curly|Droopy|Stretchy eaten: +1 Atk|Def|Spe.',
 			target: 'Normal',
-			type: 'Dragon'
+			type: 'Dragon',
+			champions: {
+				desc: "If an ally Tatsugiri has activated its Commander Ability, this move raises the user's Attack by 1 stage if the Tatsugiri is Curly Form, Defense by 1 stage if Droopy Form, or Speed by 1 stage if Stretchy Form. The effect does not happen if the Tatsugiri that activated the effect has since fainted.",
+			}
 		}
 	],
 	[
@@ -11551,6 +11560,11 @@ export const moves = new Collection<string, PokemonTypes.Move>([
 			accuracy: 90,
 			basePower: '75',
 			category: 'Physical',
+			champions: { 
+				accuracy: 95,
+				desc: 'Has a 20% chance to make the target flinch.',
+				shortDesc: '20% chance to make the foe(s) flinch.'
+			},
 			contestType: 'Tough',
 			desc: 'Has a 30% chance to make the target flinch.',
 			maxMovePower: 130,
@@ -12003,6 +12017,7 @@ export const moves = new Collection<string, PokemonTypes.Move>([
 			accuracy: 85,
 			basePower: '0',
 			category: 'Status',
+			champions: { accuracy: 100 },
 			contestType: 'Clever',
 			desc: "Lowers the target's Defense by 2 stages.",
 			name: 'Screech',
@@ -13569,6 +13584,9 @@ export const moves = new Collection<string, PokemonTypes.Move>([
 			accuracy: 90,
 			basePower: '70',
 			category: 'Physical',
+			champions: { 
+				accuracy: 100,
+			},
 			contestType: 'Cool',
 			desc: "Has a 10% chance to raise the user's Defense by 1 stage.",
 			maxMovePower: 120,

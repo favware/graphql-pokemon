@@ -248,6 +248,7 @@ enum AbilitiesEnum {
 	solidrock
 	soulheart
 	soundproof
+	specialorder
 	speedboost
 	spicyspray
 	stakeout

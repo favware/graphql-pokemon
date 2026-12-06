@@ -589,7 +589,7 @@ export const abilities = new Collection<string, PokemonTypes.Ability>([
 	[
 		'flashfire',
 		{
-			desc: 'This Pokémon is immune to Fire-type moves. The first time it is hit by a Fire-type move, its offensive stat is multiplied by 1.5 while using a Fire-type attack as long as it remains active and has this Ability. If this Pokémon is frozen, it cannot be defrosted by Fire-type attacks.',
+			desc: 'This Pokémon is immune to Fire-type moves. The first time it is hit by a Fire-type move, its offensive stat is multiplied by 1.5 while using a Fire-type attack as long as it remains active and has this Ability. If this Pokémon is frozen, it cannot be defrosted by Fire-type attacks. This Pokémon is given the Fire Boost status when hit by a Fire-type move.',
 			isFieldAbility:
 				'In Pokémon Sword and Shield, If you have a Pokémon with Flash Fire at the front of your party (even if fainted), there is a 50% chance an encounter with a Fire-type Pokémon will be forced, if possible.',
 			name: 'Flash Fire',
@@ -1947,6 +1947,13 @@ export const abilities = new Collection<string, PokemonTypes.Ability>([
 		}
 	],
 	[
+		'specialorder',
+		{
+			name: 'Special Order',
+			shortDesc: 'When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.'
+		}
+	],
+	[
 		'speedboost',
 		{
 			desc: "This Pokémon's Speed is raised by 1 stage at the end of each full turn it has been on the field.",
@@ -1979,7 +1986,8 @@ export const abilities = new Collection<string, PokemonTypes.Ability>([
 		'stalwart',
 		{
 			name: 'Stalwart',
-			shortDesc: "This Pokémon's moves cannot be redirected to a different target by any effect."
+			desc: "The Pokémon ignores the effects of Abilities and moves that draw in moves. When using its moves, the Pokémon ignores the effects of targets' substitutes. In Pokémon Champions, this Pokémon's moves ignore substitutes and cannot be redirected to a different target by any effect.",
+			shortDesc: "This Pokémon's moves cannot be redirected to a different target by any effect. Ignores substitutes and cannot be redirected by any effect."
 		}
 	],
 	[
@@ -2281,7 +2289,7 @@ export const abilities = new Collection<string, PokemonTypes.Ability>([
 	[
 		'toxicboost',
 		{
-			desc: 'While this Pokémon is poisoned, the power of its physical attacks is multiplied by 1.5.',
+			desc: 'While this Pokémon is poisoned, the power of its physical attacks is multiplied by 1.5. In Pokémon Champions, the power is doubled.',
 			name: 'Toxic Boost',
 			shortDesc: 'While this Pokémon is poisoned, its physical attacks have 1.5× power.'
 		}

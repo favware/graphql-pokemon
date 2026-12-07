@@ -895,7 +895,14 @@
 								"target": "Normal",
 								"type": "Steel",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 100,
+									"basePower": null,
+									"desc": null,
+									"pp": null,
+									"shortDesc": null,
+									"type": null
+                 				}
 							}
 						},
 						{
@@ -1194,7 +1201,14 @@
 								"target": "Adjacent Foes",
 								"type": "Rock",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 95,
+									"basePower": null,
+									"desc": "Has a 20% chance to make the target flinch.",
+									"pp": null,
+									"shortDesc": "20% chance to make the foe(s) flinch.",
+									"type": null
+             					}
 							}
 						},
 						{
@@ -2568,7 +2582,14 @@
 								"target": "Adjacent Foes",
 								"type": "Rock",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 95,
+									"basePower": null,
+									"desc": "Has a 20% chance to make the target flinch.",
+									"pp": null,
+									"shortDesc": "20% chance to make the foe(s) flinch.",
+									"type": null
+                     			}
 							}
 						},
 						{
@@ -2757,7 +2778,14 @@
 								"target": "Normal",
 								"type": "Steel",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 100,
+									"basePower": null,
+									"desc": null,
+									"pp": null,
+									"shortDesc": null,
+									"type": null
+                 				}
 							}
 						},
 						{
@@ -4568,7 +4596,14 @@
 								"target": "Adjacent Foes",
 								"type": "Rock",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 95,
+									"basePower": null,
+									"desc": "Has a 20% chance to make the target flinch.",
+									"pp": null,
+									"shortDesc": "20% chance to make the foe(s) flinch.",
+									"type": null
+                     			}
 							}
 						},
 						{
@@ -6352,7 +6387,14 @@
 								"target": "Adjacent Foes",
 								"type": "Rock",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 95,
+									"basePower": null,
+									"desc": "Has a 20% chance to make the target flinch.",
+									"pp": null,
+									"shortDesc": "20% chance to make the foe(s) flinch.",
+									"type": null
+                     			}
 							}
 						},
 						{
@@ -6568,7 +6610,14 @@
 								"target": "Normal",
 								"type": "Steel",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 100,
+									"basePower": null,
+									"desc": null,
+									"pp": null,
+									"shortDesc": null,
+									"type": null
+                 				}
 							}
 						},
 						{
@@ -8164,7 +8213,14 @@
 								"target": "Adjacent Foes",
 								"type": "Rock",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 95,
+									"basePower": null,
+									"desc": "Has a 20% chance to make the target flinch.",
+									"pp": null,
+									"shortDesc": "20% chance to make the foe(s) flinch.",
+									"type": null
+                     			}
 							}
 						},
 						{
@@ -8326,7 +8382,14 @@
 								"target": "Normal",
 								"type": "Steel",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 100,
+									"basePower": null,
+									"desc": null,
+									"pp": null,
+									"shortDesc": null,
+									"type": null
+                 				}
 							}
 						},
 						{
@@ -10388,7 +10451,14 @@
 								"target": "Adjacent Foes",
 								"type": "Rock",
 								"zMovePower": 140,
-								"champions": null
+								"champions": {
+									"accuracy": 95,
+									"basePower": null,
+									"desc": "Has a 20% chance to make the target flinch.",
+									"pp": null,
+									"shortDesc": "20% chance to make the foe(s) flinch.",
+									"type": null
+                     			}
 							}
 						},
 						{
@@ -12265,7 +12335,14 @@
 										"target": "Normal",
 										"type": "Steel",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 100,
+											"basePower": null,
+											"desc": null,
+											"pp": null,
+											"shortDesc": null,
+											"type": null
+										}
 									}
 								},
 								{
@@ -12564,7 +12641,14 @@
 										"target": "Adjacent Foes",
 										"type": "Rock",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 95,
+											"basePower": null,
+											"desc": "Has a 20% chance to make the target flinch.",
+											"pp": null,
+											"shortDesc": "20% chance to make the foe(s) flinch.",
+											"type": null
+                     					}
 									}
 								},
 								{
@@ -13938,7 +14022,14 @@
 										"target": "Adjacent Foes",
 										"type": "Rock",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 95,
+											"basePower": null,
+											"desc": "Has a 20% chance to make the target flinch.",
+											"pp": null,
+											"shortDesc": "20% chance to make the foe(s) flinch.",
+											"type": null
+                     					}
 									}
 								},
 								{
@@ -14127,7 +14218,14 @@
 										"target": "Normal",
 										"type": "Steel",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 100,
+											"basePower": null,
+											"desc": null,
+											"pp": null,
+											"shortDesc": null,
+											"type": null
+										}
 									}
 								},
 								{
@@ -15938,7 +16036,14 @@
 										"target": "Adjacent Foes",
 										"type": "Rock",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 95,
+											"basePower": null,
+											"desc": "Has a 20% chance to make the target flinch.",
+											"pp": null,
+											"shortDesc": "20% chance to make the foe(s) flinch.",
+											"type": null
+                     					}
 									}
 								},
 								{
@@ -17722,7 +17827,14 @@
 										"target": "Adjacent Foes",
 										"type": "Rock",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 95,
+											"basePower": null,
+											"desc": "Has a 20% chance to make the target flinch.",
+											"pp": null,
+											"shortDesc": "20% chance to make the foe(s) flinch.",
+											"type": null
+                     					}
 									}
 								},
 								{
@@ -17938,7 +18050,14 @@
 										"target": "Normal",
 										"type": "Steel",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 100,
+											"basePower": null,
+											"desc": null,
+											"pp": null,
+											"shortDesc": null,
+											"type": null
+										}
 									}
 								},
 								{
@@ -19534,7 +19653,14 @@
 										"target": "Adjacent Foes",
 										"type": "Rock",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 95,
+											"basePower": null,
+											"desc": "Has a 20% chance to make the target flinch.",
+											"pp": null,
+											"shortDesc": "20% chance to make the foe(s) flinch.",
+											"type": null
+                     					}
 									}
 								},
 								{
@@ -19696,7 +19822,14 @@
 										"target": "Normal",
 										"type": "Steel",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 100,
+											"basePower": null,
+											"desc": null,
+											"pp": null,
+											"shortDesc": null,
+											"type": null
+										}
 									}
 								},
 								{
@@ -21758,7 +21891,14 @@
 										"target": "Adjacent Foes",
 										"type": "Rock",
 										"zMovePower": 140,
-										"champions": null
+										"champions": {
+											"accuracy": 95,
+											"basePower": null,
+											"desc": "Has a 20% chance to make the target flinch.",
+											"pp": null,
+											"shortDesc": "20% chance to make the foe(s) flinch.",
+											"type": null
+                     					}
 									}
 								},
 								{
@@ -23567,7 +23707,14 @@
 												"target": "Adjacent Foes",
 												"type": "Rock",
 												"zMovePower": 140,
-												"champions": null
+												"champions": {
+													"accuracy": 95,
+													"basePower": null,
+													"desc": "Has a 20% chance to make the target flinch.",
+													"pp": null,
+													"shortDesc": "20% chance to make the foe(s) flinch.",
+													"type": null
+												}
 											}
 										},
 										{
@@ -24629,7 +24776,14 @@
 												"target": "Adjacent Foes",
 												"type": "Rock",
 												"zMovePower": 140,
-												"champions": null
+												"champions": {
+													"accuracy": 95,
+													"basePower": null,
+													"desc": "Has a 20% chance to make the target flinch.",
+													"pp": null,
+													"shortDesc": "20% chance to make the foe(s) flinch.",
+													"type": null
+												}
 											}
 										},
 										{
@@ -26072,7 +26226,14 @@
 												"target": "Adjacent Foes",
 												"type": "Rock",
 												"zMovePower": 140,
-												"champions": null
+												"champions": {
+													"accuracy": 95,
+													"basePower": null,
+													"desc": "Has a 20% chance to make the target flinch.",
+													"pp": null,
+													"shortDesc": "20% chance to make the foe(s) flinch.",
+													"type": null
+												}
 											}
 										},
 										{
@@ -27461,7 +27622,14 @@
 												"target": "Adjacent Foes",
 												"type": "Rock",
 												"zMovePower": 140,
-												"champions": null
+												"champions": {
+													"accuracy": 95,
+													"basePower": null,
+													"desc": "Has a 20% chance to make the target flinch.",
+													"pp": null,
+													"shortDesc": "20% chance to make the foe(s) flinch.",
+													"type": null
+												}
 											}
 										},
 										{
@@ -28824,7 +28992,14 @@
 												"target": "Adjacent Foes",
 												"type": "Rock",
 												"zMovePower": 140,
-												"champions": null
+												"champions": {
+													"accuracy": 95,
+													"basePower": null,
+													"desc": "Has a 20% chance to make the target flinch.",
+													"pp": null,
+													"shortDesc": "20% chance to make the foe(s) flinch.",
+													"type": null
+												}
 											}
 										},
 										{
@@ -30410,7 +30585,14 @@
 												"target": "Adjacent Foes",
 												"type": "Rock",
 												"zMovePower": 140,
-												"champions": null
+												"champions": {
+													"accuracy": 95,
+													"basePower": null,
+													"desc": "Has a 20% chance to make the target flinch.",
+													"pp": null,
+													"shortDesc": "20% chance to make the foe(s) flinch.",
+													"type": null
+												}
 											}
 										},
 										{

@@ -2583,7 +2583,14 @@
 								"target": "Normal",
 								"type": "Ice",
 								"zMovePower": 120,
-								"champions": null
+								"champions": {
+									"accuracy": 100,
+									"basePower": null,
+									"desc": null,
+									"pp": null,
+									"shortDesc": null,
+									"type": null
+                     			}
 							}
 						},
 						{
@@ -7891,7 +7898,14 @@
 										"target": "Normal",
 										"type": "Ice",
 										"zMovePower": 120,
-										"champions": null
+										"champions": {
+											"accuracy": 100,
+											"basePower": null,
+											"desc": null,
+											"pp": null,
+											"shortDesc": null,
+											"type": null
+										}
 									}
 								},
 								{

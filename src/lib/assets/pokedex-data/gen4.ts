@@ -3326,7 +3326,7 @@ const entries: [string, PokemonTypes.DexEntry][] = [
 	[
 		'heatranmega',
 		{
-			abilities: { first: 'flashfire', hidden: 'flamebody' },
+			abilities: { first: 'watercompaction' },
 			baseStats: { hp: 91, atk: 120, def: 106, spa: 175, spd: 141, spe: 67 },
 			catchRate: { base: 3, percentageWithOrdinaryPokeballAtFullHealth: '1.6%' },
 			baseSpecies: 'heatran',
